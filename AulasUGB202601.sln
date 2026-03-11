@@ -7,6 +7,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConceitosBasicos", "Exemplo
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConceitosPOO", "ConceitosPOO\ConceitosPOO.csproj", "{D5863505-554D-4056-B0E2-5D7389D52BE4}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestConceitosPoo", "TestConceitosPoo\TestConceitosPoo.csproj", "{0C68AD87-602B-4860-B5D4-2948CE8766A9}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -21,6 +23,10 @@ Global
 		{D5863505-554D-4056-B0E2-5D7389D52BE4}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{D5863505-554D-4056-B0E2-5D7389D52BE4}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{D5863505-554D-4056-B0E2-5D7389D52BE4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0C68AD87-602B-4860-B5D4-2948CE8766A9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0C68AD87-602B-4860-B5D4-2948CE8766A9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0C68AD87-602B-4860-B5D4-2948CE8766A9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0C68AD87-602B-4860-B5D4-2948CE8766A9}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

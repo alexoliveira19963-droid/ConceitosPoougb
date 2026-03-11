@@ -8,7 +8,6 @@ namespace ConceitosPOO
 {
     public class Agencia
     {
-       
         private string _nome;
         public string Nome
         {
@@ -16,7 +15,6 @@ namespace ConceitosPOO
             set
             {
                 _nome = value;
-
             }
         }
 
@@ -39,9 +37,13 @@ namespace ConceitosPOO
                 _numero = value;
             }
         }
+
         public Agencia(int numero)
         {
             _numero = numero;
+            _nome = string.Empty;
+            _telefone = string.Empty;
+            // _nome e _telefone inicializados explicitamente
         }
     }
 }
